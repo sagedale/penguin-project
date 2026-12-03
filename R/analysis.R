@@ -11,7 +11,7 @@ aggregate(body_mass_g ~ species, data = penguins, FUN = mean)
 # boxplot of body mass
 p <- ggplot(penguins, aes(x = species, y = body_mass_g)) +
   geom_boxplot() +
-  labs(x = "Species", y = "Body mass (g)")
+  labs(x = "Penguins", y = "Body mass (g)")
 
 pingu <- plot(x = penguins$bill_length_mm, y = penguins$bill_depth_mm)
 
